@@ -38,5 +38,16 @@ exploring backend development with Golang.
 
 <img src="https://skillicons.dev/icons?i=go,mysql,postgres" />
 
+## Contributor
+
+<br>
+
+<div align="center">
+
+<img src="./contribution-city.svg"
+     width="100%"
+     alt="GitHub Contribution City" />
+
 ---
+
 </div>
