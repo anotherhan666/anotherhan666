@@ -39,17 +39,4 @@ exploring backend development with Golang.
 <img src="https://skillicons.dev/icons?i=go,mysql,postgres" />
 
 ---
-
-## Featured Projects
-
-| Project | Description |
-|---------|-------------|
-| [PIJAK](https://pijakyo.netlify.app/) | Footwear E-Commerce |
-| [STAVIA](https://staviapro.netlify.app/) | Analytics Dashboard |
-| KUALIFI | AI-Powered Recruitment Platform |
-
----
-
-*Always learning, always creating.*
-
 </div>
