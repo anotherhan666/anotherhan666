@@ -5,16 +5,21 @@
 ---
 
 **UI/UX Designer & Creative Developer** based in Yogyakarta, Indonesia.
+
 An Informatics student at Universitas Ahmad Dahlan, passionate about
 digital design, interactive websites, motion graphics, and currently
 exploring backend development with Golang.
 
+<br>
+
 <a href="https://portfoliohan.netlify.app/">
-<img src="https://img.shields.io/badge/Portfolio-181818?style=for-the-badge&logo=netlify&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Portfolio-181818?style=for-the-badge&logo=netlify&logoColor=white"/>
 </a>
 <a href="https://www.linkedin.com/in/farhanhafidabdillah/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
+
+<br><br>
 
 ## Tech Stack
 
@@ -22,31 +27,46 @@ exploring backend development with Golang.
 
 <img src="https://skillicons.dev/icons?i=html,css,js,go,python" />
 
+<br>
+
 ### Frontend
 
 <img src="https://skillicons.dev/icons?i=react,tailwind,vite" />
+
+<br>
 
 ### Design & Creative
 
 <img src="https://skillicons.dev/icons?i=figma,ps,ai" />
 
+<br>
+
 ### Tools & Platforms
 
 <img src="https://skillicons.dev/icons?i=vscode,github,git,netlify" />
+
+<br>
 
 ### Currently Learning
 
 <img src="https://skillicons.dev/icons?i=go,mysql,postgres" />
 
-## Contributor
+<br><br>
+
+## Contributions
 
 <br>
+
+<img
+  src="https://raw.githubusercontent.com/anotherhan666/anotherhan666/main/contribution-city.svg?v=3"
+  alt="Contribution City"
+  width="100%"
+/>
+
+<br><br>
+
 ---
-<h2 align="center">Contributions</h2>
 
-<div align="center">
+*Always learning, always creating.*
 
-<img src="./contribution-city.svg" width="100%" />
-
-</div>
 </div>
