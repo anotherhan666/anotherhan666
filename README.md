@@ -53,20 +53,5 @@ exploring backend development with Golang.
 
 <br><br>
 
-## Contributions
-
-<br>
-
-<img
-  src="https://raw.githubusercontent.com/anotherhan666/anotherhan666/main/contribution-city.svg?v=3"
-  alt="Contribution City"
-  width="100%"
-/>
-
-<br><br>
-
----
-
-*Always learning, always creating.*
 
 </div>
