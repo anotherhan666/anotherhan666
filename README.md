@@ -41,13 +41,12 @@ exploring backend development with Golang.
 ## Contributor
 
 <br>
+---
+<h2 align="center">Contributions</h2>
 
 <div align="center">
 
-<img src="./contribution-city.svg"
-     width="100%"
-     alt="GitHub Contribution City" />
+<img src="./contribution-city.svg" width="100%" />
 
----
-
+</div>
 </div>
